@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rick & Morty - Personajes</title>
+  <link rel="stylesheet" href="normalize.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rick & Morty - Personajes</h1>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="fila">
+        <button id="btnTodos">Obtener TODOS</button>
+        <button id="btnLimpiar" class="sec">Limpiar</button>
+      </div>
+
+      <form id="formFiltros">
+        <div class="grid">
+          <label>
+            name
+            <input type="text" id="name" name="name" placeholder="Rick">
+          </label>
+          <label>
+            status
+            <select id="status" name="status">
+              <option value="">(cualquiera)</option>
+              <option value="alive">alive</option>
+              <option value="dead">dead</option>
+              <option value="unknown">unknown</option>
+            </select>
+          </label>
+          <label>
+            species
+            <input type="text" id="species" name="species" placeholder="Human">
+          </label>
+          <label>
+            type
+            <input type="text" id="type" name="type" placeholder="Parasite">
+          </label>
+          <label>
+            gender
+            <select id="gender" name="gender">
+              <option value="">(cualquiera)</option>
+              <option value="female">female</option>
+              <option value="male">male</option>
+              <option value="genderless">genderless</option>
+              <option value="unknown">unknown</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit">Buscar con filtros</button>
+      </form>
+
+      <p id="estado" class="estado"></p>
+    </section>
+
+    <section id="resultado" class="resultado"></section>
+  </main>
+
+  <script src="scritp.js"></script>
+</body>
+</html>
